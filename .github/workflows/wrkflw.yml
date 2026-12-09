@@ -7,7 +7,7 @@ jobs:
         runs-on: ubuntu-latest
         steps:
             - name: Pobranie kodu z repozytorium
-                uses: actions/chceckout@v4
+                uses: actions/checkout@v4
           
             - name: Wypisanie wersji
                 run: python3 --version
