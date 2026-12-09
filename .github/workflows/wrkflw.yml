@@ -7,10 +7,10 @@ jobs:
         runs-on: ubuntu-latest
         steps:
             - name: Pobranie kodu z repozytorium
-                uses: actions/checkout@v4
+              uses: actions/checkout@v4
           
             - name: Wypisanie wersji
-                run: python3 --version
+              run: python3 --version
           
             - name: Uruchamianie testu
-                run: python3 tescik.py
+              run: python3 tescik.py
