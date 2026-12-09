@@ -1,0 +1,16 @@
+name: Sprawdzenie CI
+
+on: [push]
+
+jobs:
+  test-projektu:
+  runs-on: ubuntu-latest
+  steps:
+  -name: Pobranie kodu z repozytorium
+  uses: actions/chceckout@v4
+
+  -name: Wypisanie wersji
+  run: python3 --version
+
+  -name: Uruchamianie testu
+  run: python3 tescik.py
